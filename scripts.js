@@ -9,7 +9,7 @@ const BUSINESS = {
   phoneAlt: '803-497-2043',
   email: 'luluspaintingservicesllc@gmail.com',
   area: 'Columbia, SC and surrounding areas',
-  hours: ''
+  hours: '6AM - 8PM'
 };
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -79,7 +79,6 @@ function setupReveal() {
   const items = document.querySelectorAll('.service-card, .trust-badges li');
   if (!items.length) return;
 
-  // No observer support, or reduced motion: leave everything visible.
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!('IntersectionObserver' in window) || reduced) return;
 
@@ -104,7 +103,6 @@ function setupReveal() {
 
   items.forEach((el) => observer.observe(el));
 
-  // Failsafe: if anything went wrong, nothing stays invisible.
   window.setTimeout(() => items.forEach(show), 2500);
 }
 
