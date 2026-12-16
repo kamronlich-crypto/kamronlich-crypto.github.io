@@ -1,4 +1,4 @@
-/* Lulu's Painting: behaviour
+/* Lulu's Painting Services llc: behaviour
  *
  * Business details: fill these in and the page updates itself.
  * Leave a value empty and that field honestly says "Being confirmed",
